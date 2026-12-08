@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/portrait.png" width="145" alt="Portrait de Raphaël Besancenot" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102B50,100:247BE0&height=220&section=header&text=Rapha%C3%ABl%20BESANCENOT&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Management%20%7C%20Projets%20%7C%20Transmission&descAlignY=62" width="100%" alt="Raphaël Besancenot — Portfolio professionnel" />
 
 [![Management](https://img.shields.io/badge/Management-102B50?style=for-the-badge)](#mon-adn-professionnel)
