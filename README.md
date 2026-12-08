@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/portrait.png" width="145" alt="Portrait de Raphaël Besancenot" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102B50,100:247BE0&height=220&section=header&text=Rapha%C3%ABl%20BESANCENOT&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Management%20%7C%20Projets%20%7C%20Transmission&descAlignY=62" width="100%" alt="Raphaël Besancenot — Portfolio professionnel" />
 
 [![Management](https://img.shields.io/badge/Management-102B50?style=for-the-badge)](#mon-adn-professionnel)
@@ -11,7 +13,7 @@
 
 📍 Auxerre, France
 
-[À propos](#à-propos) · [Compétences](#mon-adn-professionnel) · [Réalisations](#mes-projets-phares) · [Parcours](#mon-parcours) · [Valeurs](#ma-philosophie)
+[À propos](#à-propos) · [Professionnel](#mon-engagement-professionnel) · [Associatif](#mon-engagement-associatif) · [Réalisations](#mes-projets-phares) · [Parcours](#mon-parcours) · [Valeurs](#ma-philosophie)
 
 </div>
 
@@ -31,7 +33,11 @@ Aujourd'hui enseignant contractuel à l'IUT d'Auxerre et président du Handball 
 
 </div>
 
-## Mon ADN professionnel
+## Mon engagement professionnel
+
+![Engagement professionnel](assets/professionnel.jpg)
+
+### Mon ADN professionnel
 
 | 👥 MANAGER | 🎯 PILOTER |
 | :--- | :--- |
@@ -56,6 +62,12 @@ Création d'un organisme de formation au sein du mouvement sportif départementa
 
 Accompagnement des étudiants dans l'organisation de forums professionnels et la réalisation de projets concrets.
 
+## Mon engagement associatif
+
+![Engagement associatif](assets/associatif.jpg)
+
+**Président du Handball Club Auxerrois depuis 2020**
+
 ### 04 / Le sport comme vecteur d'inclusion
 `Leadership` `Innovation sociale` `Management associatif`
 
@@ -69,6 +81,8 @@ Pilotage d'une association employeuse, développement des activités et des part
 🏆 Trophée de l'inclusion par le sport · Organisation du championnat de France Sport Adapté
 
 <!-- Ajouter à chaque projet : contexte, objectifs, rôle, actions, KPI, preuves et analyse réflexive. -->
+
+*Les bannières sont des illustrations générées, et non des photographies documentaires des projets.*
 
 ## Mon parcours
 
